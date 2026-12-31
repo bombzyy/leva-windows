@@ -1,0 +1,40 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 416" width="1280" height="416" role="img" aria-labelledby="title desc">
+<title id="title">Leva for Windows 11</title>
+<desc id="desc">An illustrated black wave taskbar rising beneath a rose Leva Start icon, with system metrics, tray, time and app shortcuts.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#120e17"/><stop offset=".53" stop-color="#271526"/><stop offset="1" stop-color="#160f1c"/></linearGradient>
+ <radialGradient id="bloom"><stop stop-color="#ffa178"/><stop offset=".23" stop-color="#ef557b"/><stop offset=".68" stop-color="#8e2659"/><stop offset="1" stop-color="#471938" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ridge" x1="0" y1=".1" x2=".8" y2=".7"><stop stop-color="#17111b"/><stop offset=".73" stop-color="#5b2446"/><stop offset="1" stop-color="#1c1424"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#22191f"/><stop offset="1" stop-color="#060509"/></linearGradient>
+ <linearGradient id="pink" x2="1" y2=".6"><stop stop-color="#ff537e"/><stop offset="1" stop-color="#ffb3b0"/></linearGradient>
+ <path id="mark" d="M2 25 12 5Q13 3 16 3H22L12 23H19L16 29H5Q0 29 2 25M19 29 24 18Q25 16 28 16H32L26 28Q25 29 23 29Z"/>
+</defs>
+<path fill="url(#bg)" d="M0 0H1280V416H0Z"/>
+<ellipse cx="941" cy="258" rx="549" ry="330" fill="url(#bloom)"/>
+<g fill="none" stroke="#ffbdc9" stroke-opacity=".21">
+<path d="M495 344C862 341 692 42 1280 70"/>
+<path d="M487 368C862 325 759 43 1280 89"/>
+<path d="M480 383C862 299 830 60 1280 113"/>
+</g>
+<path fill="url(#ridge)" stroke="#ffb0bc" stroke-opacity=".35" d="M-4 292C436 494 739 28 1078 222Q1191 282 1284 254V422H-5Z"/>
+<path fill="#110d15" opacity=".65" d="M0 256C573 453 866 306 1280 167V416H0Z"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<use xlink:href="#mark" transform="translate(75 62) scale(2.55)" fill="url(#pink)"/>
+<text x="175" y="132" font-size="88" font-weight="700" letter-spacing="-5" fill="white">Leva</text>
+<text x="81" y="188" font-size="29" fill="#f9dce6">A floating taskbar for Windows 11</text>
+<path d="M83 308H540C736 308 744 274 905 274S1063 308 1197 308A32 32 0 0 1 1197 372H83A32 32 0 0 1 83 308Z" fill="url(#glass)" stroke="#ffe6ef" stroke-opacity=".21"/>
+<g font-size="18" font-weight="600" fill="#fff">
+<circle cx="106" cy="340" r="14" fill="none" stroke="#4e414c" stroke-width="4"/><path d="M106 326a14 14 0 0 1 4 27" fill="none" stroke="#ff7798" stroke-width="4" stroke-linecap="round"/>
+<text x="134" y="347">46%</text><text x="195" y="347" fill="#c7bac6" font-weight="400">7.3 GB</text>
+<text x="300" y="347">12%</text><path d="m354 345 9-4 8 3 9-9 7 8 9-1 8-10 6 11 10-4" stroke="#ff7394" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<rect x="452" y="321" rx="19" width="46" height="38" fill="#391e2b" stroke="#aa4d69"/>
+<path d="m468 343 7-7 7 7" stroke="#ff92ac" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M537 335q14-14 28 0m-23 6q9-9 18 0m-13 6q4-4 8 0" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>
+<rect x="589" y="329" width="30" height="16" rx="4" stroke="white" stroke-width="2" fill="none"/><rect x="592" y="332" width="21" height="10" rx="2" fill="#fff"/><text x="646" y="342">09:41</text>
+<circle cx="744" cy="328" r="4.5" fill="#ff7394"/><text x="761" y="334">Focus  25:00</text>
+<use xlink:href="#mark" fill="url(#pink)" transform="translate(881 298) scale(1.54)"/>
+<path d="M963 310h15l6 6h21v29h-42Z" fill="#ffcb4c"/><path d="M963 321h42v20q0 5-5 5h-32q-5 0-5-5Z" fill="#ffdb68"/><rect x="975" y="342" width="18" height="5" rx="2" fill="#269bf5"/>
+<rect x="1042" y="319" width="43" height="34" rx="6" fill="#29262f" stroke="#68636f"/><path d="m1051 328 7 7-7 7m12 0h11" stroke="#fff" stroke-width="3" fill="none"/>
+<circle cx="1149" cy="339" r="21" fill="#80d3ff"/><path d="M1137 339h24m-12-12v24" stroke="#172234" stroke-width="4" stroke-linecap="round"/>
+<rect x="893" y="362" width="23" height="4" rx="2" fill="#ff7496"/>
+</g></g></svg>

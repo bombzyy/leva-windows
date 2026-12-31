@@ -1,0 +1,19 @@
+# Keep this workspace private by default. Publish only the native project and its documentation.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/.github/
+!/native/
+/native/*
+!/native/*.cs
+!/native/*.ps1
+!/native/GUIDE.md
+!/native/QRCoder-License.txt
+*.log
+*.exe
+*.zip
+*.lnk
+*.pdb
+.env*
