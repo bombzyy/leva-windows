@@ -2,7 +2,7 @@
 
 Leva is a native Windows 11 taskbar replacement built with C# and WPF. Move to the bottom edge to reveal a floating dock. Open Start, switch windows or adjust audio, then move away to get your desktop space back.
 
-[**Download for Windows x64**](https://github.com/bombzyy/leva-windows/releases/download/v0.1.0/Leva-Windows-x64.zip) · [Release notes and checksum](https://github.com/bombzyy/leva-windows/releases/tag/v0.1.0) · [User guide](native/GUIDE.md)
+[**Website & interactive demo**](https://bombzyy.github.io/leva-windows/) · [**Download for Windows x64**](https://github.com/bombzyy/leva-windows/releases/download/v0.1.0/Leva-Windows-x64.zip) · [Release notes and checksum](https://github.com/bombzyy/leva-windows/releases/tag/v0.1.0) · [User guide](native/GUIDE.md)
 
 ![Illustration of Leva’s floating Windows 11 taskbar with a rose accent and curved dock](docs/leva-windows-11-taskbar.svg)
 
